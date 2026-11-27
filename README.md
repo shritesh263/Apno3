@@ -1,5 +1,10 @@
 # PranaCare Dental & Smile Clinic
 
+> [!TIP]
+> **Live Website:** **[https://pno30.vercel.app/](https://pno30.vercel.app/)**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-pno30.vercel.app-0d9488?style=for-the-badge&logo=vercel&logoColor=white)](https://pno30.vercel.app/)
+
 A responsive, client-ready business website built for **PranaCare Dental & Smile Clinic** (Baner, Pune) as part of the **ApnoAI — Project First Client** assignment.
 
 ## Features
